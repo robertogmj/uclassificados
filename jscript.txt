@@ -1,0 +1,430 @@
+<script language="JavaScript" type="text/javascript">		 
+
+			 
+
+function validar(){
+
+			   if (document.form1.txt_email.value == "")			   
+
+			   {
+
+			     alert("O campo email é obrigatório");
+
+				 document.form1.txt_email.focus();
+
+				 return(false);
+
+			   
+
+			   }
+
+			   	if (document.form1.txt_email.value.indexOf ('@') == -1 || document.form1.txt_email.value.indexOf ('.') == -1){
+
+				alert("email inválido");
+
+				document.frmlogin.txt_email.focus();
+
+				return(false);
+
+			  }
+
+			   
+
+			   if (document.form1.txt_senha.value == "")
+
+			   {
+
+			     alert("O campo senha é obrigatorio");
+
+				 document.form1.txt_senha.focus();
+
+				 return(false);
+
+			   
+
+			   }
+
+			   
+
+			    if (document.form1.txt_confirma.value == "")
+
+			   {
+
+			     alert("O campo confirma é obrigatorio");
+
+				 document.form1.txt_confirma.focus();
+
+				 return(false);
+
+			   
+
+			   }
+
+			   if (document.form1.txt_senha.value != document.form1.txt_confirma.value)
+
+			   {
+
+			     alert("O campo confirma é diferente do campos senha");
+
+				 document.form1.txt_confirma.focus();
+
+				 return(false);
+
+			   
+
+			   }
+
+			    if (document.form1.txt_nome.value == "")
+
+			   {
+
+			     alert("O campo nome é obrigatorio");
+
+				 document.form1.txt_nome.focus();
+
+				 return(false);
+
+			   
+
+			   }
+
+			   
+
+			    if (document.form1.txt_nome.value == "")
+
+			   {
+
+			     alert("O campo nome é obrigatorio");
+
+				 document.form1.txt_nome.focus();
+
+				 return(false);
+
+			   
+
+			   }
+
+			   
+
+			    if (document.form1.txt_endereco.value == "")
+
+			   {
+
+			     alert("O campo endereço é obrigatorio");
+
+				 document.form1.txt_endereco.focus();
+
+				 return(false);
+
+			   
+
+			   }
+
+			   
+
+			    if (document.form1.txt_bairro.value == "")
+
+			   {
+
+			     alert("O campo bairro é obrigatorio");
+
+				 document.form1.txt_bairro.focus();
+
+				 return(false);
+
+			   
+
+			   }
+
+			   
+
+			    if (document.form1.txt_cidade.value == "")
+
+			   {
+
+			     alert("O campo cidade é obrigatorio");
+
+				 document.form1.txt_cidade.focus();
+
+				 return(false);
+
+			   
+
+			   }
+
+			   
+
+			    if (document.form1.txt_cep.value == "")
+
+			   {
+
+			     alert("O campo cep é obrigatorio");
+
+				 document.form1.txt_cep.focus();
+
+				 return(false);
+
+			   
+
+			   }
+
+			   
+
+			    if (document.form1.txt_uf.value == "")
+
+			   {
+
+			     alert("O campo UF é obrigatorio");
+
+				 document.form1.txt_uf.focus();
+
+				 return(false);
+
+			   
+
+			   }
+			   
+			   if (document.form1.txt_cpf.value == "00000000000")			   
+
+			   {
+
+			     alert("CPF Invalido");
+
+				 document.form1.txt_cpf.focus();
+
+				 return(false);
+
+			   
+
+			   }
+			   
+			   if (document.form1.txt_cpf.value == "11111111111")			   
+
+			   {
+
+			     alert("CPF Invalido");
+
+				 document.form1.txt_cpf.focus();
+
+				 return(false);
+
+			   
+
+			   }
+			   
+			   if (document.form1.txt_cpf.value == "22222222222")			   
+
+			   {
+
+			     alert("CPF Invalido");
+
+				 document.form1.txt_cpf.focus();
+
+				 return(false);
+
+			   
+
+			   }
+			   
+			   if (document.form1.txt_cpf.value == "33333333333")			   
+
+			   {
+
+			     alert("CPF Invalido");
+
+				 document.form1.txt_cpf.focus();
+
+				 return(false);
+
+			   
+
+			   }
+			   
+			   if (document.form1.txt_cpf.value == "44444444444")			   
+
+			   {
+
+			     alert("CPF Invalido");
+
+				 document.form1.txt_cpf.focus();
+
+				 return(false);
+
+			   
+
+			   }
+			   
+			   if (document.form1.txt_cpf.value == "55555555555")			   
+
+			   {
+
+			     alert("CPF Invalido");
+
+				 document.form1.txt_cpf.focus();
+
+				 return(false);
+
+			   
+
+			   }
+			   
+			   if (document.form1.txt_cpf.value == "66666666666")			   
+
+			   {
+
+			     alert("CPF Invalido");
+
+				 document.form1.txt_cpf.focus();
+
+				 return(false);
+
+			   
+
+			   }
+			   
+			   if (document.form1.txt_cpf.value == "77777777777")			   
+
+			   {
+
+			     alert("CPF Invalido");
+
+				 document.form1.txt_cpf.focus();
+
+				 return(false);
+
+			   
+
+			   }
+			   
+			   if (document.form1.txt_cpf.value == "88888888888")			   
+
+			   {
+			     alert("CPF Invalido");
+
+				 document.form1.txt_cpf.focus();
+
+				 return(false);			   
+
+			   }
+			   
+			   if (document.form1.txt_cpf.value == "99999999999")			   
+
+			   {
+
+			     alert("CPF Invalido");
+
+				 document.form1.txt_cpf.focus();
+
+				 return(false);			   
+
+			   }
+			   
+			   <?php			   
+			   	for ($t = 9; $t < 11; $t++) {
+            	for ($d = 0, $c = 0; $c < $t; $c++) {
+                $d += $txt_cpf{$c} * (($t + 1) - $c);
+            	}
+
+            	$d = ((10 * $d) % 11) % 10;
+
+            	if ($txt_cpf{$c} != $d) {
+            	}
+        		}
+				?>
+			   
+			   if (document.form1.txt_cpf.value != $d)			   
+
+			   {
+			   <?php			   
+			   	for ($t = 9; $t < 11; $t++) {
+            	for ($d = 0, $c = 0; $c < $t; $c++) {
+                $d += $cpf{$c} * (($t + 1) - $c);
+            	}
+
+            	$d = ((10 * $d) % 11) % 10;
+
+            	if ($cpf{$c} != $d) {
+            	}
+        		}
+				?>
+			     alert("CPF Invalido");
+
+				 document.form1.txt_cpf.focus();
+
+				 return(false);			   
+
+			   }
+
+			   
+
+			   
+
+			   return(true);			 
+
+			 
+
+			 }
+
+			 
+
+			 
+
+          
+
+		    function critica()
+
+			 {
+
+			   if (document.frmlogin.tx_email.value == "")
+
+			   {
+
+			     alert("O campo email é obrigatório");
+
+				 document.frmlogin.tx_email.focus();
+
+				 return(false);
+
+			   
+
+			   }
+
+			   	if (document.frmlogin.tx_email.value.indexOf ('@') == -1 || document.frmlogin.tx_email.value.indexOf ('.') == -1){
+
+				alert("email inválido");
+
+				document.frmlogin.tx_email.focus();
+
+				return(false);
+
+			  }
+
+			   
+
+			   if (document.frmlogin.tx_senha.value == "")
+
+			   {
+
+			     alert("O campo senha é obrigatorio");
+
+				 document.frmlogin.tx_senha.focus();
+
+				 return(false);
+
+			   
+
+			   }
+
+			   
+
+			   return(true);			 
+
+			 
+
+			 }
+
+			 
+
+		
+
+</script>

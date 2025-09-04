@@ -1,0 +1,134 @@
+#progreso {
+background: url(textarea.png) no-repeat;
+background-position: -300px 0px;
+width: 300px;
+height: 14px;
+text-align: center;
+color: #000000;
+font-size: 8pt;
+font-family: Arial;
+text-transform: uppercase;
+}
+
+.lateral {
+	background-color: #FFFFFF;
+	margin: 2px;
+	padding: 2px;
+	border: 1px solid #1F5572;
+}
+.categoria {
+	background:#CCCCCC;
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: bold;
+	color: #012638;
+	}
+.subcategoria {
+	background: #FFFFFF;
+	font-size:11px;
+	border-bottom-width: 1px;
+	border-bottom-style: dashed;
+	border-bottom-color: #CCCCCC;
+	font-family: Arial, Helvetica, sans-serif;
+	color: #333333;
+	font-weight: bold;
+	height: 17px;
+	}
+.meio {
+	font-size:11px;
+	margin: 2px;
+	padding: 2px;
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	border-bottom: 1px dashed #CCCCCC;
+	}
+.cat {
+	font-size:11px;
+	margin: 2px;
+	padding: 2px;
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	border: 1px solid #999999;
+	}
+.tarja {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 14px;
+	font-weight: bold;
+	color: #FFFFFF;
+	background-color: #A2C7A2;
+	margin: 2px;
+	padding: 2px;
+}
+.logout {
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:12px;
+	background-color: #003333;
+	color: #FFFFFF;
+	border: 2px solid #CCCCCC;
+	font-weight: bold;
+	}
+.tarja2 {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 13px;
+	color: #333333;
+	border: 1px solid #003333;
+	background-image: url(imagens/div_fundo.jpg);
+	background-repeat: repeat-x;
+	height:61px;
+	}
+.texto {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	background-color: #F7F7F7;
+	margin: 3px;
+	padding: 3px;
+	border: 1px solid #999999;
+	color: #333333;
+}
+.estilo_L {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	background-color: #FBFBFB;
+	height: 20px;
+	border: 1px solid #999999;
+	}
+	
+.fora {
+	border: 1px solid #000033;
+	}
+.L_doshed {
+	font-family:Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	background-color: #FBFBFB;
+	border-bottom-width: 1px;
+	border-bottom-style: dashed;
+	border-bottom-color: #999999;
+	height: 17px;
+	border-left-width: 1px;
+	border-left-style: solid;
+	border-left-color: #999999;
+	}
+.paginacao {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	font-weight: bold;
+	color: #000000;
+	background-color: #FFFFFF;
+	border: 1px solid #990000;
+	margin: 2px;
+	padding: 2px;
+}
+.paginacao2 {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	font-weight: bold;
+	color: #3486A5;
+	background-color: #E9E9E9;
+	border: 1px solid #CC0000;
+	margin: 2px;
+	padding: 2px;
+}
+.cat_cat {
+	font-size: 14px;
+	font-weight: bold;
+	color: #FFFFFF;
+	background-color: #A2C7A2;
+}
